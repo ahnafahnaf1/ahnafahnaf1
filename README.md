@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-I am a **Full-Stack Software Engineer** and **Tech Lead** based in **Kalmunai, Sri Lanka**, driven by systems-level logic, clean software architecture, and practical automation. 
+I am a **Full-Stack Software Engineer** based in **Kalmunai, Sri Lanka**, driven by systems-level logic, clean software architecture, and practical automation. 
 
 - 🔭 **Currently Working On:** Leading full-stack architecture and backend systems (`FixMate`, `MobilePOS`),contributing as a **Software Engineer Intern** at **LMC Global Technologies (PVT) Ltd**.
 - 🧠 **Systems & AI Engineering:** Building custom language runtimes in **Go**, OS-level automation agents in **Python**, and cross-platform mobile apps in **Flutter**.
